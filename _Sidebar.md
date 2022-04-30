@@ -6,3 +6,4 @@
 
 # How to use
 
+### [Building your player](https://github.com/NeoOniX/IArena-2/wiki/Building-your-player)
