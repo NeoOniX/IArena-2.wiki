@@ -1,5 +1,3 @@
-# Building your player
-
 This part of the wiki will cover how to create your player for IArena-2.  
 You can either create a new player from scratch or edit it from the original IArena.
 
