@@ -23,7 +23,7 @@ When you open match settings, you should arrive on this page :
 ![Match settings](https://github.com/NeoOniX/IArena-2/blob/main/Docs/img/wiki/launch_game/settings.png)
 
 Here, you can : 
-- `Back` to return to the match menu
+- Click `Back` to return to the match menu
 - Edit the game configuration
 - Choose the theme
 - Select the map or set it to choose randomly
