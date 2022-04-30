@@ -14,7 +14,7 @@ Here, you can click on :
 
 When you open an editor, you should arrive on this page :
 
-![Main page](https://github.com/NeoOniX/IArena-2/blob/main/Docs/img/wiki/player_editor/editor.png)
+![Editor](https://github.com/NeoOniX/IArena-2/blob/main/Docs/img/wiki/player_editor/editor.png)
 
 In this example, we are editing the Training bot player data.  
 On the top left, you can enter the name of the player.  
