@@ -46,7 +46,7 @@ namespace IArena.YourNameHere {
 
 ### Create your classes
 
-For the next parts, we will presents method and attributs made available by classes that some of your own classes will extends, following this graph :
+For the next parts, we will presents method and attributs made available by classes that some of your own classes will extends, following this graph :  
 ![Heritage](https://github.com/NeoOniX/IArena-2/blob/main/Docs/img/wiki/player_creation/heritage.png)
 
 #### Entity
