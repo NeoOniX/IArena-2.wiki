@@ -89,10 +89,10 @@ For the next parts, we will presents method and attributs made available by clas
 
 #### ControlBase
 
-| Method / Attribute | Parameters | Returns | Description |
-| :---: | :--- | :---: | :--- |
-| Agents || List\<Agent\> | List of all Agents in your team |
-| GetAgentsOfType<T> (T : Agent) || List\<T\> | List of all Agents in your team of Type T (T must extends Agent) |
+| Method | Returns | Description |
+| :---: |:---: | :--- |
+| Agents | List\<Agent\> | List of all Agents in your team |
+| GetAgentsOfType<T> (T : Agent) | List\<T\> | List of all Agents in your team of Type T (T must extends Agent) |
 
 ### TargetInformations
 
